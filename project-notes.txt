@@ -1,3 +1,4 @@
 Team Project Sync
 This project practices Git and GitHub collaboration.
 It uses clone, push, fetch and pull.
+Added from the first clone
